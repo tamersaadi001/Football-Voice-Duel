@@ -1,0 +1,24 @@
+packages:
+  "framer-motion": "For stunning page transitions, player card flips, and micro-interactions"
+  "socket.io-client": "Real-time communication with the backend"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility function to efficiently merge Tailwind CSS classes"
+  "lucide-react": "Beautiful, consistent icons for the UI"
+  "react-circular-progressbar": "For the circular countdown timer during gameplay"
+
+images:
+  - path: "artifacts/web/public/images/hero-stadium.png"
+    description: "Dark, cinematic, dramatic view of a floodlit football stadium pitch at night, deep shadows, subtle red and green light accents, highly detailed, atmospheric"
+    aspect_ratio: "16:9"
+  - path: "artifacts/web/public/images/pattern-bg.png"
+    description: "Subtle dark geometric mesh pattern with tiny dots and diagonal lines, sports technical feel, almost black background"
+    aspect_ratio: "16:9"
+  - path: "artifacts/web/public/images/card-back.png"
+    description: "Sleek, dark carbon fiber texture with a subtle glowing red abstract football crest logo in the center"
+    aspect_ratio: "3:4"
+
+notes:
+  - Socket.io connects to window.location.origin
+  - Auth uses @workspace/replit-auth-web
+  - Native RTCPeerConnection used for WebRTC to avoid bundler issues
+  - Dark sports theme (Red/Green accents, no purple)
